@@ -1,0 +1,42 @@
+body {
+  font-family: 'Times New Roman';
+  background-image: url("prelim1.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: scroll;
+  line-height: 1.5;
+  background-color: #080808;
+  color: #333;
+}
+
+
+.navbar {
+  background-color: #00aeff;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 1rem;
+  align-items: center;
+}
+
+.navbar .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.navbar .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.navbar .nav-links a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.navbar .nav-links a:hover {
+  color: #00535e;
+}
+
